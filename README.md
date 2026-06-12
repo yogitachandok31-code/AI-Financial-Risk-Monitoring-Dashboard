@@ -1,74 +1,98 @@
 # 🏦 NeoFin AI – Financial Risk Monitoring & Fraud Detection System
 
 <p align="center">
-AI-Powered Fraud Detection • Risk Scoring • Workflow Automation • Executive Monitoring Dashboard
+  <img src="https://img.shields.io/badge/Automation-n8n-orange?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Analytics-PowerBI-yellow?style=for-the-badge">
+  <img src="https://img.shields.io/badge/AI-OpenAI-green?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Database-Google%20Sheets-blue?style=for-the-badge">
+</p>
+
+<p align="center">
+AI-Powered Fraud Detection • Risk Scoring • Workflow Automation • Real-Time Monitoring
 </p>
 
 ---
 
-## 📌 Project Overview
+# 📌 Project Overview
 
-NeoFin AI is an intelligent Financial Risk Monitoring and Fraud Detection platform designed to automate transaction surveillance, risk assessment, and fraud investigation.
+NeoFin AI is an AI-powered Financial Risk Monitoring and Fraud Detection platform designed to automate transaction surveillance, identify suspicious activities, assess risk levels, and trigger real-time alerts.
 
-Built using **n8n, OpenAI, Google Sheets, Power BI, and Email Automation**, the platform continuously analyzes transactions against predefined fraud indicators, generates risk scores, and automatically escalates high-risk cases for review.
+The solution combines:
 
-The solution demonstrates how AI and workflow automation can strengthen fraud prevention, operational efficiency, and compliance monitoring within financial institutions.
+* Rule-Based Fraud Detection
+* AI-Powered Investigation
+* Automated Risk Scoring
+* Executive Dashboards
+* Real-Time Alerting
 
----
-
-## 🎯 Business Problem
-
-Financial organizations process large volumes of transactions daily, making manual fraud monitoring slow, costly, and error-prone.
-
-Common challenges include:
-
-* Delayed fraud identification
-* High manual review effort
-* Inconsistent risk assessment
-* Limited visibility into suspicious activity
-* Compliance monitoring gaps
-
-NeoFin AI addresses these challenges through automated monitoring, intelligent risk scoring, and real-time alerting.
+to help organizations improve fraud prevention, compliance monitoring, and operational efficiency.
 
 ---
 
-## 🚀 Key Features
+# 🎯 Problem Statement
 
-### 🔍 Real-Time Fraud Monitoring
+Financial institutions process thousands of transactions every day.
+
+Manual fraud monitoring creates challenges such as:
+
+* Delayed fraud detection
+* High operational costs
+* Human errors
+* Compliance risks
+* Slow investigation processes
+
+NeoFin AI automates fraud detection workflows and enables faster, more accurate decision-making.
+
+---
+
+# 🚀 Key Features
+
+## 🔍 Real-Time Fraud Monitoring
 
 * Continuous transaction surveillance
-* Instant fraud detection
-* Automated risk flagging
-* Live monitoring workflow
+* Automated fraud flagging
+* Live transaction tracking
+* Instant risk assessment
 
-### 🤖 AI-Powered Investigation
+---
 
-* Transaction analysis using AI
-* Suspicious activity identification
-* Automated fraud summaries
-* Context-aware risk insights
+## 🤖 AI-Powered Investigation
 
-### ⚡ Smart Risk Rule Engine
+* AI-generated fraud analysis
+* Context-aware transaction review
+* Automated investigation summaries
+* Smart risk explanations
 
-* High-value transaction detection
-* Geographic anomaly monitoring
-* Login risk analysis
-* Velocity checks
-* Behavioral pattern detection
+---
 
-### 📧 Automated Alerting
+## ⚡ Smart Risk Rule Engine
+
+The platform evaluates transactions against multiple fraud indicators:
+
+* High Transaction Amount
+* Geographic Anomaly Detection
+* Login Risk Monitoring
+* Transaction Velocity Checks
+* Behavioral Pattern Analysis
+
+---
+
+## 📧 Automated Alerting
 
 * Email notifications
-* High-risk escalation workflows
-* Fraud case alerts
+* High-risk transaction alerts
+* Escalation workflows
 * Compliance reporting support
 
-### 📊 Executive Dashboard
+---
 
-* Fraud trends visualization
-* Risk distribution analysis
-* High-risk transaction tracking
-* Operational performance monitoring
+## 📊 Executive Dashboard
+
+* Fraud KPIs
+* Risk Trends
+* Transaction Monitoring
+* Investigation Tracking
+* Operational Insights
 
 ---
 
@@ -98,95 +122,121 @@ Executive Dashboard
 
 ---
 
-## 🛠️ Technology Stack
+# 🛠️ Technology Stack
 
-| Category            | Technology             |
-| ------------------- | ---------------------- |
-| Workflow Automation | n8n                    |
-| AI Investigation    | OpenAI API             |
-| Database            | Google Sheets          |
-| Dashboarding        | Power BI               |
-| Notifications       | Gmail Automation       |
-| Fraud Detection     | Rule-Based Risk Engine |
-| Reporting           | Executive Dashboard    |
+| Category            | Technology          |
+| ------------------- | ------------------- |
+| Workflow Automation | n8n                 |
+| AI Analysis         | OpenAI API          |
+| Database            | Google Sheets       |
+| Dashboarding        | Power BI            |
+| Alerts              | Gmail Automation    |
+| Fraud Detection     | Rule-Based Engine   |
+| Reporting           | Executive Dashboard |
 
 ---
 
 # 📸 Project Screenshots
 
-## Executive Command Center
-
-![Executive Command Center](Executive%20command%20Center.jpeg)
-
-Shows:
-
-* Fraud overview KPIs
-* Total transactions monitored
-* Risk distribution summary
-* Executive monitoring dashboard
-
----
-
 <table>
 <tr>
-<td><img src="assets/Executive-command-Center.jpeg"></td>
-<td><img src="assets/Fraud-Deep-Dive.jpeg"></td>
+<td align="center">
+
+### Executive Command Center
+
+<img src="assets/Executive-command-Center.jpeg" width="100%">
+
+</td>
+
+<td align="center">
+
+### Fraud Deep Dive Dashboard
+
+<img src="assets/Fraud-Deep-Dive.jpeg" width="100%">
+
+</td>
 </tr>
+
 <tr>
-<td><img src="assets/Live-Automation-Proof.jpeg"></td>
-<td><img src="assets/Rule-Engine-and-Automation.jpeg"></td>
+<td align="center">
+
+### Live Automation Monitoring
+
+<img src="assets/Live-Automation-Proof.jpeg" width="100%">
+
+</td>
+
+<td align="center">
+
+### Rule Engine & Automation Workflow
+
+<img src="assets/Rule-Engine-and-Automation.jpeg" width="100%">
+
+</td>
 </tr>
 </table>
 
-Shows:
+---
 
-* n8n workflow architecture
-* Fraud detection automation
-* AI investigation process
-* Alert escalation pipeline
+# 📂 Repository Structure
+
+```text
+NeoFin-AI-Fraud-Detection-System/
+│
+├── README.md
+│
+├── assets/
+│   ├── Executive-command-Center.jpeg
+│   ├── Fraud-Deep-Dive.jpeg
+│   ├── Live-Automation-Proof.jpeg
+│   └── Rule-Engine-and-Automation.jpeg
+│
+├── workflow/
+├── dashboard/
+├── reports/
+└── documentation/
+```
 
 ---
 
-## 📈 Fraud Detection Logic
+# 📈 Fraud Detection Logic
 
-The system evaluates transactions against multiple fraud indicators.
-
-### High Transaction Amount
+## High Transaction Amount
 
 * Detects unusually large transactions
 * Threshold-based monitoring
 
-### Location Anomaly
+## Geographic Anomaly
 
-* Identifies transactions from unusual locations
-* Geographic risk assessment
+* Transactions from unusual locations
+* Geo-risk analysis
 
-### Suspicious Login Activity
+## Suspicious Login Activity
 
 * Multiple failed login attempts
-* Device mismatch detection
+* Unknown device detection
 
-### Transaction Velocity
+## Transaction Velocity
 
-* Excessive transaction frequency
+* Multiple transactions in short time periods
 * Rapid activity monitoring
 
-### Behavioral Risk Analysis
+## Behavioral Risk Analysis
 
-* Pattern-based anomaly detection
-* Historical behavior comparison
+* Pattern recognition
+* Historical transaction comparison
 
 ---
 
-## 🔄 End-to-End Workflow
+# 🔄 Workflow Process
 
 ### Step 1
 
-Transaction enters monitoring system.
+Transaction enters the monitoring system.
 
 ### Step 2
 
-Risk engine evaluates fraud indicators.
+Risk engine evaluates predefined fraud rules.
 
 ### Step 3
 
@@ -194,7 +244,7 @@ AI agent performs contextual investigation.
 
 ### Step 4
 
-Risk score is calculated.
+Risk score is generated.
 
 ### Step 5
 
@@ -206,68 +256,66 @@ Automated alerts are triggered.
 
 ### Step 7
 
-Dashboard updates in real time.
+Executive dashboard updates in real time.
 
 ---
 
-## 📊 Business Impact
-
-### Operational Benefits
+# 📊 Business Impact
 
 ✅ Reduced manual fraud investigation effort
 
 ✅ Faster fraud identification
 
-✅ Improved risk visibility
+✅ Improved compliance monitoring
 
-✅ Enhanced compliance monitoring
+✅ Real-time operational visibility
 
-✅ Automated alert management
+✅ Automated escalation process
 
-✅ Better operational efficiency
+✅ Better risk management
 
 ---
 
-## 🎯 Use Cases
+# 🎯 Use Cases
 
 * Banking Fraud Detection
 * AML Monitoring Support
 * FinTech Risk Management
-* Credit Card Fraud Analysis
-* Compliance Monitoring
-* Operational Risk Management
-* Financial Crime Investigation
+* Credit Card Fraud Detection
+* Compliance Automation
+* Operational Risk Analysis
+* Financial Crime Monitoring
 
 ---
 
-## 📚 Skills Demonstrated
+# 📚 Skills Demonstrated
 
-### Finance & Risk
+## Finance & Risk
 
 * Fraud Detection
-* Financial Risk Assessment
-* AML Monitoring Concepts
-* Compliance Analytics
-* Transaction Monitoring
+* Risk Assessment
+* Compliance Monitoring
+* AML Concepts
+* Financial Analytics
 
-### Data & Analytics
+## Data & BI
 
 * Power BI Dashboarding
-* Risk Scoring Models
-* Data Visualization
 * KPI Development
+* Data Visualization
+* Risk Reporting
 
-### Automation & AI
+## Automation & AI
 
 * n8n Workflow Automation
-* AI Agent Development
 * OpenAI Integration
-* Automated Alert Systems
+* AI Agents
+* Gmail Automation
 * Process Automation
 
 ---
 
-## 🔮 Future Enhancements
+# 🔮 Future Enhancements
 
 * Machine Learning Fraud Models
 * Predictive Risk Analytics
@@ -279,7 +327,7 @@ Dashboard updates in real time.
 
 ---
 
-## 👨‍💼 Author
+# 👩‍💼 Author
 
 **Yogita Rani**
 
@@ -287,14 +335,19 @@ MBA Finance | Financial Analytics | Risk Management | AI Automation
 
 GitHub: https://github.com/klathwalipm22-tech
 
+LinkedIn: Add Your LinkedIn URL
+
 ---
 
-## ⭐ Support
+# ⭐ Support
 
-If you found this project useful, consider giving it a **Star ⭐** and connecting with me for opportunities in:
+If you found this project useful, please consider giving it a **Star ⭐**
+
+Open to opportunities in:
 
 * Financial Analytics
-* Risk Management
 * AML & Compliance
-* AI Automation
+* Risk Management
 * Business Intelligence
+* AI Automation
+* Fraud Detection
