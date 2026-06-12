@@ -136,46 +136,19 @@ Executive Dashboard
 
 ---
 
-# 📸 Project Screenshots
-
-<table>
-<tr>
-<td align="center">
+## 📸 Project Screenshots
 
 ### Executive Command Center
-
-<img src="assets/Executive-command-Center.jpeg" width="100%">
-
-</td>
-
-<td align="center">
+![Executive Command Center](./executive-command-center.jpeg)
 
 ### Fraud Deep Dive Dashboard
-
-<img src="assets/Fraud-Deep-Dive.jpeg" width="100%">
-
-</td>
-</tr>
-
-<tr>
-<td align="center">
+![Fraud Deep Dive Dashboard](./fraud-deep-dive.jpeg)
 
 ### Live Automation Monitoring
-
-<img src="assets/Live-Automation-Proof.jpeg" width="100%">
-
-</td>
-
-<td align="center">
+![Live Automation Monitoring](./live-automation-proof.jpeg)
 
 ### Rule Engine & Automation Workflow
-
-<img src="assets/Rule-Engine-and-Automation.jpeg" width="100%">
-
-</td>
-</tr>
-</table>
-
+![Rule Engine & Automation Workflow](./rule-engine-automation.jpeg)
 ---
 
 # 📂 Repository Structure
