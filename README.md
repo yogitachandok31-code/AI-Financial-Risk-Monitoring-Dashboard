@@ -127,35 +127,16 @@ Shows:
 
 ---
 
-## Fraud Deep Dive Dashboard
-
-![Fraud Deep Dive](Fraud%20Deep%20DIve.jpeg)
-
-Shows:
-
-* High-risk transaction analysis
-* Fraud investigation metrics
-* Transaction trend monitoring
-* Risk segmentation
-
----
-
-## Live Automation Monitoring
-
-![Live Automation Proof](Live%20Automation%20Proof.jpeg)
-
-Shows:
-
-* Active workflow execution
-* Automated fraud monitoring
-* Real-time transaction processing
-* System health monitoring
-
----
-
-## Rule Engine & Automation Workflow
-
-![Rule Engine](Rule%20Engine%20and%20Automation.jpeg)
+<table>
+<tr>
+<td><img src="assets/Executive-command-Center.jpeg"></td>
+<td><img src="assets/Fraud-Deep-Dive.jpeg"></td>
+</tr>
+<tr>
+<td><img src="assets/Live-Automation-Proof.jpeg"></td>
+<td><img src="assets/Rule-Engine-and-Automation.jpeg"></td>
+</tr>
+</table>
 
 Shows:
 
